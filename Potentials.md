@@ -1,4 +1,4 @@
-# Documentation on the implementation of the Monte Carlo simulation
+# Potentials included
 
 There are several potentials already implemented. They are:
 * Pseudo-hard sphere
